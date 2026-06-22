@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openai
+python-dotenv==1.2.2
+jupyter
+ipykernel
+transformers
+torch
+accelerate

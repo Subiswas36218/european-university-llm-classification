@@ -1,0 +1,18 @@
+
+Classify the university name.
+
+Categories:
+
+religious_background
+technical_or_field_specific
+named_after_person_scientist
+named_after_person_political
+geographical_reference
+institutional_form
+historical_or_legacy
+other
+
+Return ONLY category.
+
+University:
+{name}
